@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Player X's turn"
+        android:textSize="20sp"
+        android:layout_marginBottom="20dp"
+        android:contentDescription="Game status" />
+
+    <GridLayout
+        android:id="@+id/gridLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:rowCount="3"
+        android:columnCount="3">
+
+        <Button
+            android:id="@+id/button00"
+            android:tag="0,0"
+            android:onClick="onCellClicked"
+            android:text=""
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:textSize="32sp"
+            android:contentDescription="Top left cell" />
+
+        <Button
+            android:id="@+id/button01"
+            android:tag="0,1"
+            android:onClick="onCellClicked"
+            android:text=""
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:textSize="32sp"
+            android:contentDescription="Top middle cell" />
+
+        <Button
+            android:id="@+id/button02"
+            android:tag="0,2"
+            android:onClick="onCellClicked"
+            android:text=""
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:textSize="32sp"
+            android:contentDescription="Top right cell" />
+
+        <Button
+            android:id="@+id/button10"
+            android:tag="1,0"
+            android:onClick="onCellClicked"
+            android:text=""
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:textSize="32sp"
+            android:contentDescription="Middle left cell" />
+
+        <Button
+            android:id="@+id/button11"
+            android:tag="1,1"
+            android:onClick="onCellClicked"
+            android:text=""
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:textSize="32sp"
+            android:contentDescription="Middle cell" />
+
+        <Button
+            android:id="@+id/button12"
+            android:tag="1,2"
+            android:onClick="onCellClicked"
+            android:text=""
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:textSize="32sp"
+            android:contentDescription="Middle right cell" />
+
+        <Button
+            android:id="@+id/button20"
+            android:tag="2,0"
+            android:onClick="onCellClicked"
+            android:text=""
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:textSize="32sp"
+            android:contentDescription="Bottom left cell" />
+
+        <Button
+            android:id="@+id/button21"
+            android:tag="2,1"
+            android:onClick="onCellClicked"
+            android:text=""
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:textSize="32sp"
+            android:contentDescription="Bottom middle cell" />
+
+        <Button
+            android:id="@+id/button22"
+            android:tag="2,2"
+            android:onClick="onCellClicked"
+            android:text=""
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:textSize="32sp"
+            android:contentDescription="Bottom right cell" />
+    </GridLayout>
+
+    <Button
+        android:id="@+id/resetButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Reset Game"
+        android:onClick="onResetClicked"
+        android:layout_marginTop="20dp"
+        android:contentDescription="Reset button" />
+</LinearLayout>
